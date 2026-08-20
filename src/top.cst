@@ -1,0 +1,9 @@
+IO_LOC "clk" 35;
+IO_PORT "clk" PULL_MODE=NONE;
+IO_LOC "ledg" 16;
+IO_LOC "ledb" 17;
+IO_LOC "ledr" 18;
+IO_LOC "key_a" 15;
+IO_PORT "key_a" IO_TYPE=LVCMOS18 PULL_MODE=UP;
+IO_LOC "key_b" 14;
+IO_PORT "key_b" IO_TYPE=LVCMOS18 PULL_MODE=UP;
